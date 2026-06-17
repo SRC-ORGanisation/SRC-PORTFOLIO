@@ -1,10 +1,11 @@
 import { Component, HostListener, ChangeDetectionStrategy, ChangeDetectorRef } from '@angular/core';
 import { MagneticDirective } from '../../directives/magnetic.directive';
+import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive';
 
 @Component({
   selector: 'app-nav',
   standalone: true,
-  imports: [MagneticDirective],
+  imports: [MagneticDirective, SmoothAnchorDirective],
   template: `
     <nav id="nav" [class.scrolled]="isScrolled" [class.nav-hidden]="isHidden">
       <div class="nav-logo" (mouseenter)="scrambleLogo()">

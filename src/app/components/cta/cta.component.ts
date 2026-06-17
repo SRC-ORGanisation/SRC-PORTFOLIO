@@ -1,11 +1,12 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RevealDirective } from '../../directives/reveal.directive';
 import { MagneticDirective } from '../../directives/magnetic.directive';
+import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive';
 
 @Component({
     selector: 'app-cta',
     standalone: true,
-    imports: [RevealDirective, MagneticDirective],
+    imports: [RevealDirective, MagneticDirective, SmoothAnchorDirective],
     template: `
     <section id="cta">
       <div class="cta-glow"></div>

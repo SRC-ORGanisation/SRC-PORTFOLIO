@@ -39,61 +39,15 @@ import { FooterComponent } from './components/footer/footer.component';
     <app-nav />
     <app-hero />
     <app-marquee />
-
-    @defer (on viewport) {
-      <app-story />
-    } @placeholder {
-      <div style="min-height:400px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-team />
-    } @placeholder {
-      <div style="min-height:400px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-work />
-    } @placeholder {
-      <div style="min-height:400px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-services />
-    } @placeholder {
-      <div style="min-height:400px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-tech />
-    } @placeholder {
-      <div style="min-height:400px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-process />
-    } @placeholder {
-      <div style="min-height:400px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-testimonial />
-    } @placeholder {
-      <div style="min-height:300px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-cta />
-    } @placeholder {
-      <div style="min-height:300px"></div>
-    }
-
-    @defer (on viewport) {
-      <app-contact />
-    } @placeholder {
-      <div style="min-height:400px"></div>
-    }
-
+    <app-story />
+    <app-team />
+    <app-work />
+    <app-services />
+    <app-tech />
+    <app-process />
+    <app-testimonial />
+    <app-cta />
+    <app-contact />
     <app-footer />
   `,
   styles: [`

@@ -39,6 +39,11 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Offset anchor-link jumps so target sections clear the fixed navbar */
+section[id] {
+    scroll-margin-top: 100px;
+}
+
 body {
     background: var(--bg);
     color: var(--white);

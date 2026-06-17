@@ -1,10 +1,11 @@
 import { Component, AfterViewInit, OnDestroy, ElementRef, ViewChild, ChangeDetectionStrategy, HostListener, NgZone } from '@angular/core';
 import { MagneticDirective } from '../../directives/magnetic.directive';
+import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive';
 
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [MagneticDirective],
+  imports: [MagneticDirective, SmoothAnchorDirective],
   template: `
     <section id="hero">
       <canvas #heroCanvas id="heroCanvas"></canvas>
@@ -53,7 +54,7 @@ import { MagneticDirective } from '../../directives/magnetic.directive';
         that ships fast and outlasts the hype.</p>
       <div class="hero-ctas">
         <a href="#work" class="cta-main" appMagnetic><span>See Our Work</span></a>
-        <a href="#cta" class="cta-sec" appMagnetic>Start a Project</a>
+        <a href="#contact" class="cta-sec" appMagnetic>Start a Project</a>
       </div>
       <div class="scroll-hint">
         <div class="scroll-mouse">

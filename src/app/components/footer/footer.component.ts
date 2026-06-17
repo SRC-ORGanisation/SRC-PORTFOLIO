@@ -1,8 +1,10 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive';
 
 @Component({
     selector: 'app-footer',
     standalone: true,
+    imports: [SmoothAnchorDirective],
     template: `
     <footer>
       <div class="footer-top-line"></div>
