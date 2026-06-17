@@ -1,133 +1,98 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RevealDirective } from '../../directives/reveal.directive';
-import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-team',
   standalone: true,
-  imports: [RevealDirective, RouterModule],
+  imports: [RevealDirective],
   template: `
-    <section id="team">
+    <section id="pillars">
       <div class="team-bg-text">S · R · C</div>
       <div class="section-wrap">
         <div class="team-header" appReveal>
-          <div class="s-tag" style="justify-content:center">The Three Pillars</div>
-          <h2>Meet the <span>architects</span><br>of your next product</h2>
+          <div class="s-tag" style="justify-content:center">What SRC Stands For</div>
+          <h2>Three forces.<br>One <span>standard</span> of excellence.</h2>
         </div>
         <div class="team-cards">
 
-          <!-- SAITEJA -->
+          <!-- SPEED -->
           <div class="t-card tc-s" appReveal>
             <div class="t-bg-letter">S</div>
             <div class="t-card-glow tc-s-glow"></div>
             <div class="t-avatar" style="animation:glowPulse 3s ease-in-out infinite">
               <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-                <defs><radialGradient id="av-s" cx="50%" cy="30%" r="60%"><stop offset="0%" stop-color="#FF6B50"/><stop offset="100%" stop-color="#FF1A00"/></radialGradient></defs>
                 <circle cx="40" cy="40" r="40" fill="rgba(255,61,26,0.12)"/>
                 <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(255,61,26,0.3)" stroke-width="1"/>
-                <ellipse cx="40" cy="34" rx="16" ry="18" fill="url(#av-s)" opacity="0.9"/>
-                <path d="M24 28 Q24 14 40 12 Q56 14 56 28 Q50 18 40 17 Q30 18 24 28Z" fill="rgba(20,10,5,0.9)"/>
-                <ellipse cx="34" cy="31" rx="3" ry="3.5" fill="#1a0800"/>
-                <ellipse cx="46" cy="31" rx="3" ry="3.5" fill="#1a0800"/>
-                <circle cx="35" cy="30" r="1.2" fill="rgba(255,255,255,0.9)"/>
-                <circle cx="47" cy="30" r="1.2" fill="rgba(255,255,255,0.9)"/>
-                <image href="/images/saiteja.png" x="12" y="12" width="56" height="56" preserveAspectRatio="xMidYMid slice" style="border-radius: 50%" clip-path="circle(28px at 40px 40px)"/>
-                <path d="M18 70 Q20 54 40 52 Q60 54 62 70" fill="rgba(255,61,26,0.25)"/>
-                <text x="33" y="65" font-family="monospace" font-size="8" fill="rgba(255,61,26,0.6)">&lt;/&gt;</text>
+                <path d="M45 16 L26 44 H38 L34 64 L55 35 H43 Z" fill="var(--s)" opacity="0.9"/>
                 <circle cx="40" cy="40" r="38" fill="none" stroke="rgba(255,61,26,0.15)" stroke-width="2" stroke-dasharray="4 6"/>
               </svg>
             </div>
-            <div class="t-role">Frontend Architect</div>
-            <div class="t-name">Sai Teja</div>
-            <div class="t-quote">"I make browsers jealous"</div>
-            <p class="t-desc">The visual alchemist. Saiteja sees the finished product before a single keystroke. He transforms wireframes into living, breathing interfaces that feel inevitable.</p>
+            <div class="t-role">S — Velocity</div>
+            <div class="t-name">Speed</div>
+            <div class="t-quote">"Momentum is a feature."</div>
+            <p class="t-desc">We ship in days, not quarters. Tight feedback loops, ruthless prioritization, and automation at every layer mean you see working software fast — and keep seeing it, sprint after sprint.</p>
             <div class="t-skills">
-              <span class="t-sk">React</span><span class="t-sk">Next.js</span><span class="t-sk">TypeScript</span><span class="t-sk">Tailwind</span><span class="t-sk">Figma</span><span class="t-sk">GSAP</span><span class="t-sk">Three.js</span>
+              <span class="t-sk">Rapid MVPs</span><span class="t-sk">Agile Sprints</span><span class="t-sk">CI/CD</span><span class="t-sk">Automation</span><span class="t-sk">Performance</span><span class="t-sk">Lighthouse 99+</span>
             </div>
             <div class="skill-bar-wrap">
-              <div class="sb-row"><span class="sb-name">React</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="96" style="background:var(--s)"></div></div><span class="sb-pct">96%</span></div>
-              <div class="sb-row"><span class="sb-name">UI/UX</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="92" style="background:var(--s)"></div></div><span class="sb-pct">92%</span></div>
-              <div class="sb-row"><span class="sb-name">Animation</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="88" style="background:var(--s)"></div></div><span class="sb-pct">88%</span></div>
+              <div class="sb-row"><span class="sb-name">Time to MVP</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="96" style="background:var(--s)"></div></div><span class="sb-pct">96%</span></div>
+              <div class="sb-row"><span class="sb-name">Deploy Freq.</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="94" style="background:var(--s)"></div></div><span class="sb-pct">94%</span></div>
+              <div class="sb-row"><span class="sb-name">Page Speed</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="98" style="background:var(--s)"></div></div><span class="sb-pct">98%</span></div>
             </div>
-            <a routerLink="/profile/saiteja" class="t-link">View Portfolio</a>
           </div>
 
-          <!-- RAVI KISHORE -->
+          <!-- RELIABILITY -->
           <div class="t-card tc-r" appReveal [delay]="'.15s'">
             <div class="t-bg-letter">R</div>
             <div class="t-card-glow tc-r-glow"></div>
             <div class="t-avatar" style="animation:glowPulse 3.5s ease-in-out infinite;animation-delay:-1s">
               <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-                <defs><radialGradient id="av-r" cx="50%" cy="30%" r="60%"><stop offset="0%" stop-color="#40FFD0"/><stop offset="100%" stop-color="#00C890"/></radialGradient></defs>
                 <circle cx="40" cy="40" r="40" fill="rgba(0,255,194,0.1)"/>
                 <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(0,255,194,0.25)" stroke-width="1"/>
-                <ellipse cx="40" cy="34" rx="16" ry="18" fill="url(#av-r)" opacity="0.85"/>
-                <path d="M24 30 Q24 14 40 12 Q56 14 56 30 Q51 20 40 19 Q29 20 24 30Z" fill="rgba(10,25,20,0.95)"/>
-                <ellipse cx="34" cy="31" rx="3" ry="3.5" fill="#051510"/>
-                <ellipse cx="46" cy="31" rx="3" ry="3.5" fill="#051510"/>
-                <circle cx="35" cy="30" r="1.2" fill="rgba(255,255,255,0.9)"/>
-                <circle cx="47" cy="30" r="1.2" fill="rgba(255,255,255,0.9)"/>
-                <path d="M34 40 Q40 44 46 40" stroke="#051510" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-                <rect x="29" y="27" width="11" height="8" rx="2" fill="none" stroke="rgba(0,255,194,0.5)" stroke-width="1"/>
-                <rect x="41" y="27" width="11" height="8" rx="2" fill="none" stroke="rgba(0,255,194,0.5)" stroke-width="1"/>
-                <image href="/images/ravi.png" x="12" y="12" width="56" height="56" preserveAspectRatio="xMidYMid slice" clip-path="circle(28px at 40px 40px)"/>
-                <path d="M18 70 Q20 54 40 52 Q60 54 62 70" fill="rgba(0,255,194,0.2)"/>
-                <text x="33" y="65" font-family="monospace" font-size="7" fill="rgba(0,255,194,0.6)">{{ '{' }}API{{ '}' }}</text>
+                <path d="M40 18 L56 25 V40 C56 52 48 60 40 64 C32 60 24 52 24 40 V25 Z" fill="rgba(0,255,194,0.08)" stroke="var(--r)" stroke-width="2"/>
+                <path d="M33 41 L38 47 L48 34" fill="none" stroke="var(--r)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
                 <circle cx="40" cy="40" r="38" fill="none" stroke="rgba(0,255,194,0.12)" stroke-width="2" stroke-dasharray="2 4"/>
               </svg>
             </div>
-            <div class="t-role">Backend Engineer</div>
-            <div class="t-name">Ravi Kishore</div>
-            <div class="t-quote">"Your data's safest hands"</div>
-            <p class="t-desc">The architect of invisible excellence. Ravi builds the systems that never break. APIs that sing, databases that scale, and server logic so clean it reads like literature.</p>
+            <div class="t-role">R — Trust</div>
+            <div class="t-name">Reliability</div>
+            <div class="t-quote">"Software that earns its sleep."</div>
+            <p class="t-desc">Systems that hold under load and at 3 AM. Everything we ship is tested, observable, and engineered for uptime — so your product is there every single time a user shows up.</p>
             <div class="t-skills">
-              <span class="t-sk">Node.js</span><span class="t-sk">Python</span><span class="t-sk">PostgreSQL</span><span class="t-sk">MongoDB</span><span class="t-sk">AWS</span><span class="t-sk">Docker</span><span class="t-sk">Redis</span>
+              <span class="t-sk">Testing</span><span class="t-sk">Observability</span><span class="t-sk">99.9% Uptime</span><span class="t-sk">Scalable APIs</span><span class="t-sk">Security</span><span class="t-sk">Monitoring</span>
             </div>
             <div class="skill-bar-wrap">
-              <div class="sb-row"><span class="sb-name">Node.js</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="97" style="background:var(--r)"></div></div><span class="sb-pct">97%</span></div>
-              <div class="sb-row"><span class="sb-name">DB Design</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="94" style="background:var(--r)"></div></div><span class="sb-pct">94%</span></div>
-              <div class="sb-row"><span class="sb-name">DevOps</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="89" style="background:var(--r)"></div></div><span class="sb-pct">89%</span></div>
+              <div class="sb-row"><span class="sb-name">Uptime</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="99" style="background:var(--r)"></div></div><span class="sb-pct">99%</span></div>
+              <div class="sb-row"><span class="sb-name">Test Cover</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="93" style="background:var(--r)"></div></div><span class="sb-pct">93%</span></div>
+              <div class="sb-row"><span class="sb-name">Resilience</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="95" style="background:var(--r)"></div></div><span class="sb-pct">95%</span></div>
             </div>
-            <a routerLink="/profile/ravi" class="t-link">View Portfolio</a>
           </div>
 
-          <!-- CHAKRI -->
+          <!-- CREATIVITY -->
           <div class="t-card tc-c" appReveal [delay]="'.3s'">
             <div class="t-bg-letter">C</div>
             <div class="t-card-glow tc-c-glow"></div>
             <div class="t-avatar" style="animation:glowPulse 4s ease-in-out infinite;animation-delay:-2s">
               <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
-                <defs><radialGradient id="av-c" cx="50%" cy="30%" r="60%"><stop offset="0%" stop-color="#E8C060"/><stop offset="100%" stop-color="#B8860B"/></radialGradient></defs>
                 <circle cx="40" cy="40" r="40" fill="rgba(212,168,67,0.1)"/>
                 <circle cx="40" cy="40" r="32" fill="none" stroke="rgba(212,168,67,0.25)" stroke-width="1"/>
-                <ellipse cx="40" cy="34" rx="16" ry="18" fill="url(#av-c)" opacity="0.9"/>
-                <path d="M24 32 Q23 14 40 11 Q57 14 56 32 Q50 22 40 21 Q30 22 24 32Z" fill="rgba(15,10,0,0.95)"/>
-                <ellipse cx="34" cy="31" rx="3" ry="3.5" fill="#100800"/>
-                <ellipse cx="46" cy="31" rx="3" ry="3.5" fill="#100800"/>
-                <circle cx="35" cy="30" r="1.2" fill="rgba(255,255,255,0.9)"/>
-                <circle cx="47" cy="30" r="1.2" fill="rgba(255,255,255,0.9)"/>
-                <path d="M34 40 Q40 44 46 40" stroke="#100800" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-                <path d="M22 30 Q22 14 40 14 Q58 14 58 30" fill="none" stroke="rgba(212,168,67,0.6)" stroke-width="2.5" stroke-linecap="round"/>
-                <rect x="20" y="28" width="6" height="10" rx="3" fill="rgba(212,168,67,0.5)"/>
-                <image href="/images/chakri.png" x="12" y="12" width="56" height="56" preserveAspectRatio="xMidYMid slice" clip-path="circle(28px at 40px 40px)"/>
-                <path d="M18 70 Q20 54 40 52 Q60 54 62 70" fill="rgba(212,168,67,0.18)"/>
-                <text x="33" y="65" font-family="monospace" font-size="7" fill="rgba(212,168,67,0.6)">∞ FS</text>
+                <path d="M40 17 L45 35 L63 40 L45 45 L40 63 L35 45 L17 40 L35 35 Z" fill="var(--c)" opacity="0.85"/>
+                <circle cx="40" cy="40" r="5.5" fill="rgba(15,10,0,0.55)"/>
                 <circle cx="40" cy="40" r="38" fill="none" stroke="rgba(212,168,67,0.12)" stroke-width="2" stroke-dasharray="8 4"/>
               </svg>
             </div>
-            <div class="t-role">Fullstack &amp; DevOps</div>
-            <div class="t-name">Chakri</div>
-            <div class="t-quote">"I ship, therefore I am"</div>
-            <p class="t-desc">The bridge between worlds. Fluent in frontend elegance and backend power, Chakri is the one who brings both halves together and makes sure everything actually reaches your users.</p>
+            <div class="t-role">C — Craft</div>
+            <div class="t-name">Creativity</div>
+            <div class="t-quote">"Details are the difference."</div>
+            <p class="t-desc">Interfaces people remember. We fuse design, motion, and engineering into experiences that feel inevitable — the kind of craft that sets your product apart long before a feature comparison.</p>
             <div class="t-skills">
-              <span class="t-sk">Vue.js</span><span class="t-sk">Express</span><span class="t-sk">CI/CD</span><span class="t-sk">Firebase</span><span class="t-sk">Linux</span><span class="t-sk">GraphQL</span><span class="t-sk">K8s</span>
+              <span class="t-sk">Product Design</span><span class="t-sk">Motion</span><span class="t-sk">Branding</span><span class="t-sk">UX</span><span class="t-sk">Design Systems</span><span class="t-sk">Prototyping</span>
             </div>
             <div class="skill-bar-wrap">
-              <div class="sb-row"><span class="sb-name">Fullstack</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="93" style="background:var(--c)"></div></div><span class="sb-pct">93%</span></div>
-              <div class="sb-row"><span class="sb-name">DevOps</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="91" style="background:var(--c)"></div></div><span class="sb-pct">91%</span></div>
-              <div class="sb-row"><span class="sb-name">Infra</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="85" style="background:var(--c)"></div></div><span class="sb-pct">85%</span></div>
+              <div class="sb-row"><span class="sb-name">Design</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="97" style="background:var(--c)"></div></div><span class="sb-pct">97%</span></div>
+              <div class="sb-row"><span class="sb-name">Motion</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="92" style="background:var(--c)"></div></div><span class="sb-pct">92%</span></div>
+              <div class="sb-row"><span class="sb-name">Originality</span><div class="sb-track"><div class="sb-fill" [attr.data-w]="94" style="background:var(--c)"></div></div><span class="sb-pct">94%</span></div>
             </div>
-            <a routerLink="/profile/chakri" class="t-link">View Portfolio</a>
           </div>
 
         </div>

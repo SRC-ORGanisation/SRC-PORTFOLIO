@@ -11,10 +11,12 @@ import { MagneticDirective } from '../../directives/magnetic.directive';
         <span class="logo-s">S</span><span class="logo-dot">·</span><span class="logo-r">R</span><span class="logo-dot">·</span><span class="logo-c">C</span>
       </div>
       <ul class="nav-links">
+        <li><a href="#pillars">Pillars</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-      <a href="#cta" class="nav-btn" appMagnetic><span>Let's Build</span></a>
+      <a href="#contact" class="nav-btn" appMagnetic><span>Let's Build</span></a>
     </nav>
   `,
   styles: [`

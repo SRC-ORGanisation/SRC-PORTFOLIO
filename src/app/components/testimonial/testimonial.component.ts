@@ -111,15 +111,15 @@ import { RevealDirective } from '../../directives/reveal.directive';
 export class TestimonialComponent implements OnInit, OnDestroy {
     testimonials = [
         {
-            quote: 'Working with SRC felt less like hiring freelancers and more like having three co-founders who happened to be engineering geniuses. The product they delivered was beyond our expectations — and they were early.',
+            quote: 'SRC moved faster than any team we\'ve worked with. We had a working product in three weeks and a full launch in two months — without a single dropped detail.',
             author: '— Founder, Nexus Platform',
         },
         {
-            quote: 'SRC didn\'t just build our app — they rethought our entire UX. The result? 40% higher engagement and users who actually love using our product.',
+            quote: 'They didn\'t just build our app — they rethought our entire experience. The result? 40% higher engagement and users who actually love the product.',
             author: '— CEO, Bloom Marketplace',
         },
         {
-            quote: 'The level of craft in their code is something I\'ve never seen from an agency. Clean architecture, zero tech debt, and they actually documented everything. Legends.',
+            quote: 'The engineering quality is rare: clean architecture, zero tech debt, fully documented, and rock-solid uptime since the day we launched.',
             author: '— CTO, Vault Finance',
         },
     ];

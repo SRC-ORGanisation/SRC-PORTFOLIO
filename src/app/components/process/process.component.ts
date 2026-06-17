@@ -149,7 +149,7 @@ export class ProcessComponent {
     steps = [
         { num: '01', title: 'Deep Discovery', desc: "We don't start with code. We start with ruthless questions. What problem, who for, what does real success look like at 1000 users?", icon: '🔍' },
         { num: '02', title: 'Design Sprint', desc: 'Wireframes, prototypes, component libraries. You see the product before we write a single migration. No surprises.', icon: '✦' },
-        { num: '03', title: 'Agile Build', desc: "Weekly sprints. Live staging demos. Transparent Notion boards. You're never in the dark about what's happening or why.", icon: '⚡' },
+        { num: '03', title: 'Agile Build', desc: "Weekly sprints. Live staging demos. Transparent boards. You're never in the dark about what's happening or why.", icon: '⚡' },
         { num: '04', title: 'Launch + Beyond', desc: 'Go-live is act one, not the finale. We monitor, optimize, and support. Your growth is our portfolio.', icon: '🚀' },
     ];
 }

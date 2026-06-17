@@ -13,7 +13,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
             <div class="s-tag">Selected Work</div>
             <h2>What We've<br>Built</h2>
           </div>
-          <div class="work-meta">15+ Projects<br>Delivered<br>On Time</div>
+          <div class="work-meta">50+ Projects<br>Delivered<br>On Time</div>
         </div>
         <div class="projects">
 
@@ -30,6 +30,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
               <div class="proj-num">PROJECT 01 — SAAS PLATFORM</div>
               <div class="proj-name">Nexus — Analytics &amp;<br>Dashboard Platform</div>
               <div class="proj-stack">React · Node.js · PostgreSQL · AWS · Stripe</div>
+              <div class="proj-result"><span>↑ 38% activation</span><span>2.1s → 0.4s load</span></div>
             </div>
           </div>
 
@@ -46,6 +47,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
               <div class="proj-num">PROJECT 02</div>
               <div class="proj-name">Bloom — Marketplace Platform</div>
               <div class="proj-stack">Next.js · Stripe · MongoDB · Vercel</div>
+              <div class="proj-result"><span>↑ 40% engagement</span><span>3-week MVP</span></div>
             </div>
           </div>
 
@@ -62,6 +64,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
               <div class="proj-num">PROJECT 03</div>
               <div class="proj-name">Vault — Finance Tracker</div>
               <div class="proj-stack">Vue.js · Python · Firebase · Plaid API</div>
+              <div class="proj-result"><span>99.9% uptime</span><span>zero data incidents</span></div>
             </div>
           </div>
 
@@ -121,6 +124,18 @@ import { RevealDirective } from '../../directives/reveal.directive';
       transform: translateY(-4px); 
     }
     .proj-stack { font-family: 'JetBrains Mono', monospace; font-size: .58rem; letter-spacing: 2px; color: rgba(242,237,228,.3); text-transform: uppercase; }
+    .proj-result {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px;
+      max-height: 0; opacity: 0; overflow: hidden;
+      transition: max-height .5s var(--ease-out-expo), opacity .5s var(--ease-out-expo), margin-top .5s var(--ease-out-expo);
+    }
+    .proj:hover .proj-result { max-height: 60px; opacity: 1; }
+    .proj-result span {
+      font-family: 'JetBrains Mono', monospace; font-size: .55rem; letter-spacing: 2px;
+      text-transform: uppercase; padding: 5px 12px; border-radius: 20px;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+      color: var(--white); backdrop-filter: blur(8px);
+    }
     .proj-arrow { 
       position: absolute; top: 36px; right: 36px; width: 52px; height: 52px; 
       border: 1px solid rgba(255,255,255,.1); 

@@ -12,20 +12,20 @@ import { MagneticDirective } from '../../directives/magnetic.directive';
       <!-- Floating UI cards with perspective tilt -->
       <div class="hero-float" style="top:22%;left:4%;animation:floatY 7s ease-in-out infinite">
         <div class="float-card glass-card">
-          <div class="fc-label">Projects Shipped</div>
-          <div class="fc-val" style="color:var(--gold)">15+ ↑</div>
+          <div class="fc-label">Projects Delivered</div>
+          <div class="fc-val" style="color:var(--gold)">50+ ↑</div>
         </div>
       </div>
       <div class="hero-float" style="top:28%;right:5%;animation:floatY 9s ease-in-out infinite;animation-delay:-3s">
         <div class="float-card glass-card">
-          <div class="fc-label">Stack Coverage</div>
-          <div class="fc-val" style="color:var(--r)">Full ✦</div>
+          <div class="fc-label">Uptime SLA</div>
+          <div class="fc-val" style="color:var(--r)">99.9% ✦</div>
         </div>
       </div>
       <div class="hero-float" style="bottom:26%;left:6%;animation:floatY2 8s ease-in-out infinite;animation-delay:-5s">
         <div class="float-card glass-card">
-          <div class="fc-label">Response Time</div>
-          <div class="fc-val" style="color:var(--s)">48H ⚡</div>
+          <div class="fc-label">Avg. Response</div>
+          <div class="fc-val" style="color:var(--s)">24H ⚡</div>
         </div>
       </div>
       <div class="hero-float" style="bottom:28%;right:6%;animation:floatY 10s ease-in-out infinite;animation-delay:-2s">
@@ -38,19 +38,22 @@ import { MagneticDirective } from '../../directives/magnetic.directive';
       <h1 class="hero-h1">
         <span class="h1-line1">
           <span class="h1-word" style="animation-delay:.6s">We&nbsp;</span>
-          <span class="h1-word" style="animation-delay:.7s">Don't</span>
+          <span class="h1-word" style="animation-delay:.7s">Build</span>
         </span>
-        <span class="h1-line2"><span class="h1-line2-text h1-word" style="animation-delay:.85s">Build Code</span></span>
+        <span class="h1-line2"><span class="h1-line2-text h1-word" style="animation-delay:.85s">What Lasts</span></span>
       </h1>
       <div class="hero-tagline">
-        <span class="tagline-we">We Build</span>
-        <span class="tagline-futures">Futures</span>
+        <span class="tagline-we">Speed · Reliability ·</span>
+        <span class="tagline-futures">Creativity</span>
         <span class="tagline-cursor">|</span>
       </div>
-      <p class="hero-sub">Three minds. One obsession. Every project a masterpiece.<br>Saiteja × Ravi Kishore × Chakri</p>
+      <p class="hero-sub">SRC is a digital product studio built on three forces —
+        <b style="color:var(--s)">Speed</b>, <b style="color:var(--r)">Reliability</b>,
+        and <b style="color:var(--c)">Creativity</b>. We turn ambitious ideas into software
+        that ships fast and outlasts the hype.</p>
       <div class="hero-ctas">
-        <a href="#work" class="cta-main" appMagnetic><span>Explore Our Work</span></a>
-        <a href="#cta" class="cta-sec" appMagnetic>Hire the Trio</a>
+        <a href="#work" class="cta-main" appMagnetic><span>See Our Work</span></a>
+        <a href="#cta" class="cta-sec" appMagnetic>Start a Project</a>
       </div>
       <div class="scroll-hint">
         <div class="scroll-mouse">

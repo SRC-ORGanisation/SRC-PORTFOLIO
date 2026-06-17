@@ -15,22 +15,22 @@ import { MagneticDirective } from '../../directives/magnetic.directive';
       </div>
       <div class="section-wrap">
         <div class="cta-inner" appReveal>
-          <div class="cta-tag">Ready to build something legendary?</div>
+          <div class="cta-tag">Ready to build something that lasts?</div>
           <h2 class="cta-h">
             <span class="w1">Let's</span>
             <span class="w2">Work.</span>
           </h2>
-          <a href="mailto:hello&#64;srcstudio.dev" class="cta-mail">
-            <span>hello&#64;srcstudio.dev</span>
+          <a href="mailto:srcai2026&#64;gmail.com" class="cta-mail">
+            <span>srcai2026&#64;gmail.com</span>
             <span class="mail-cursor">|</span>
           </a>
           <div style="display:flex;gap:20px;justify-content:center">
-            <a href="mailto:hello&#64;srcstudio.dev" class="cta-main" appMagnetic><span>Start a Project</span></a>
+            <a href="#contact" class="cta-main" appMagnetic><span>Start a Project</span></a>
             <a href="#story" class="cta-sec" appMagnetic>Our Story</a>
           </div>
           <div class="cta-badges">
             <div class="cb">
-              <div class="cb-n">48H</div>
+              <div class="cb-n">24H</div>
               <div class="cb-l">Response Time</div>
             </div>
             <div class="cb">
@@ -38,8 +38,8 @@ import { MagneticDirective } from '../../directives/magnetic.directive';
               <div class="cb-l">Ready Always</div>
             </div>
             <div class="cb">
-              <div class="cb-n">3×</div>
-              <div class="cb-l">The Expertise</div>
+              <div class="cb-n">99.9%</div>
+              <div class="cb-l">Uptime SLA</div>
             </div>
             <div class="cb">
               <div class="cb-n">∞</div>

@@ -10,7 +10,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
       <div class="section-wrap">
         <div class="svc-head" appReveal>
           <h2>Core<br>Capabilities</h2>
-          <p>We don't juggle fifty different technologies poorly. We specialize deeply in a modernized, battle-tested stack to deliver uncompromising quality from pixel to database.</p>
+          <p>We don't juggle fifty technologies poorly. We specialize deeply in a modern, battle-tested stack and own the full lifecycle — from the first pixel to production at scale — so quality never falls through the cracks.</p>
         </div>
         <div class="svc-grid">
           @for (svc of services; track svc.num; let i = $index) {
@@ -50,9 +50,9 @@ import { RevealDirective } from '../../directives/reveal.directive';
       box-shadow: 0 20px 50px rgba(0,0,0,.5);
     }
     /* Add specific glows to each service based on index */
-    .svc:nth-child(1):hover { box-shadow: 0 20px 50px rgba(255,61,26,.15); border-color: rgba(255,61,26,.3); }
-    .svc:nth-child(2):hover { box-shadow: 0 20px 50px rgba(212,168,67,.15); border-color: rgba(212,168,67,.3); }
-    .svc:nth-child(3):hover { box-shadow: 0 20px 50px rgba(0,255,194,.15); border-color: rgba(0,255,194,.3); }
+    .svc:nth-child(3n+1):hover { box-shadow: 0 20px 50px rgba(255,61,26,.15); border-color: rgba(255,61,26,.3); }
+    .svc:nth-child(3n+2):hover { box-shadow: 0 20px 50px rgba(212,168,67,.15); border-color: rgba(212,168,67,.3); }
+    .svc:nth-child(3n+3):hover { box-shadow: 0 20px 50px rgba(0,255,194,.15); border-color: rgba(0,255,194,.3); }
 
     .svc-ico { width: 64px; height: 64px; margin-bottom: 32px; position: relative; transition: transform .6s var(--ease-out-expo); }
     .svc:hover .svc-ico { transform: scale(1.15) rotate(5deg); }
@@ -93,15 +93,33 @@ export class ServicesComponent {
         },
         {
             num: '02',
-            name: 'Fullstack Systems',
+            name: 'Fullstack Engineering',
             desc: 'End-to-end applications. We architect, build, and deploy — from high-performance backend APIs to pixel-perfect responsive frontends.',
             icon: `<svg viewBox="0 0 56 56" fill="none"><circle cx="28" cy="28" r="26" stroke="var(--gold)" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.6"/><path d="M16 28 L22 22 L28 28 L34 22 L40 28" stroke="var(--gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M16 35 L22 29 L28 35 L34 29 L40 35" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.5"/></svg>`,
         },
         {
             num: '03',
-            name: 'Cloud Architecture',
-            desc: 'AWS, Docker, Kubernetes, CI/CD pipelines. Your product ships fast, scales gracefully under heavy load, and stays online independently.',
+            name: 'Cloud & DevOps',
+            desc: 'AWS, Docker, Kubernetes, CI/CD pipelines. Your product ships fast, scales gracefully under heavy load, and stays online — with monitoring that catches issues before users do.',
             icon: `<svg viewBox="0 0 56 56" fill="none"><rect x="6" y="18" width="44" height="24" rx="6" stroke="var(--neon)" stroke-width="2"/><circle cx="16" cy="30" r="4" fill="rgba(0,255,194,0.4)"/><circle cx="28" cy="30" r="4" fill="var(--neon)"/><circle cx="40" cy="30" r="4" fill="rgba(0,255,194,0.4)"/><path d="M20 30 L24 30 M32 30 L36 30" stroke="var(--neon)" stroke-width="2" stroke-linecap="round"/></svg>`,
+        },
+        {
+            num: '04',
+            name: 'Web & Mobile Apps',
+            desc: 'Responsive web apps and cross-platform mobile experiences built from one codebase — fast, native-feeling, and consistent across every screen.',
+            icon: `<svg viewBox="0 0 56 56" fill="none"><rect x="8" y="10" width="28" height="36" rx="4" stroke="var(--ember)" stroke-width="1.5"/><rect x="30" y="22" width="18" height="28" rx="3" stroke="var(--ember)" stroke-width="2" fill="rgba(3,3,10,0.9)"/><path d="M14 16 H30 M14 22 H26" stroke="var(--ember)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/><circle cx="39" cy="45" r="1.6" fill="var(--ember)"/></svg>`,
+        },
+        {
+            num: '05',
+            name: 'API & Integrations',
+            desc: 'Clean, documented APIs and rock-solid third-party integrations — payments, auth, data, and the glue that makes your stack work as one system.',
+            icon: `<svg viewBox="0 0 56 56" fill="none"><circle cx="14" cy="28" r="6" stroke="var(--gold)" stroke-width="2"/><circle cx="42" cy="16" r="6" stroke="var(--gold)" stroke-width="2"/><circle cx="42" cy="40" r="6" stroke="var(--gold)" stroke-width="2"/><path d="M19 25 L37 18 M19 31 L37 38" stroke="var(--gold)" stroke-width="2" stroke-linecap="round"/></svg>`,
+        },
+        {
+            num: '06',
+            name: 'Performance & SEO',
+            desc: 'Sub-second loads, perfect Core Web Vitals, and search visibility engineered in from day one. Speed that users feel and crawlers reward.',
+            icon: `<svg viewBox="0 0 56 56" fill="none"><path d="M10 40 A20 20 0 1 1 46 40" stroke="var(--neon)" stroke-width="2" fill="none"/><path d="M28 38 L38 22" stroke="var(--neon)" stroke-width="2.5" stroke-linecap="round"/><circle cx="28" cy="38" r="3.5" fill="var(--neon)"/><path d="M28 14 V18 M14 22 L17 25 M42 22 L39 25" stroke="var(--neon)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/></svg>`,
         }
     ];
 }

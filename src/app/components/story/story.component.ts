@@ -42,8 +42,8 @@ import { RevealDirective } from '../../directives/reveal.directive';
       <div class="section-wrap">
         <div class="story-grid">
           <div appReveal>
-            <div class="s-tag">Our Origin</div>
-            <h2 class="big-title">Three friends.<br>One <em>crazy</em><br>idea that<br>worked.</h2>
+            <div class="s-tag">Who We Are</div>
+            <h2 class="big-title">One studio.<br>Three <em>forces</em>.<br>Zero<br>compromise.</h2>
             <div class="src-giant">
               <span class="src-g-l s">S</span>
               <span class="src-g-l r">R</span>
@@ -51,18 +51,18 @@ import { RevealDirective } from '../../directives/reveal.directive';
             </div>
           </div>
           <div class="story-right" appReveal [delay]="'.2s'">
-            <p>It started at 2AM. Three engineers. One question: <strong>what if we stopped building someone else's dream?</strong></p>
-            <p><strong>Saiteja, Ravi Kishore, and Chakri</strong> — each a specialist, together unstoppable. We combined frontend mastery, backend precision, and fullstack versatility into a company that punches above any agency.</p>
-            <p>Not freelancers. Not a side gig. A <strong>dedicated product company</strong> that treats every project like our own startup. We argue over architecture at midnight because we care that much.</p>
+            <p>SRC was built on one conviction: <strong>great software is the product of three forces working in lockstep</strong> — Speed, Reliability, and Creativity.</p>
+            <p>We're not a body shop, and we're not an agency that vanishes at launch. We're a <strong>dedicated product studio</strong> that treats every engagement as if our own company depended on it.</p>
+            <p>From the first wireframe to the thousandth deploy, we move fast, build systems that don't break, and sweat the details most teams never even see.</p>
             <div class="stats-grid">
               <div class="stat-box" appReveal [delay]="'.1s'">
-                <div class="stat-n" #stat1>15+</div>
-                <div class="stat-l">Projects Shipped</div>
+                <div class="stat-n" #stat1>50+</div>
+                <div class="stat-l">Projects Delivered</div>
                 <div class="stat-glow"></div>
               </div>
               <div class="stat-box" appReveal [delay]="'.2s'">
-                <div class="stat-n" #stat2>3</div>
-                <div class="stat-l">Specialists</div>
+                <div class="stat-n" #stat2>99.9%</div>
+                <div class="stat-l">Uptime SLA</div>
                 <div class="stat-glow"></div>
               </div>
               <div class="stat-box" appReveal [delay]="'.3s'">

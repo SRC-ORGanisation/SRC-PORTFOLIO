@@ -7,20 +7,20 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
     <div class="marquee-section">
       <div class="marquee-wrap">
         <div class="marquee-inner">
-          <span class="marquee-item">FULLSTACK DEVELOPMENT</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">UI / UX DESIGN</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">REACT &amp; NODE.JS</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">SAITEJA × RAVI KISHORE × CHAKRI</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">API INTEGRATION</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">CLOUD DEPLOYMENT</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">MOBILE APPS</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">FULLSTACK DEVELOPMENT</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">UI / UX DESIGN</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">REACT &amp; NODE.JS</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">SAITEJA × RAVI KISHORE × CHAKRI</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">API INTEGRATION</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">CLOUD DEPLOYMENT</span><span class="marquee-sep">✦</span>
-          <span class="marquee-item">MOBILE APPS</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">SPEED</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">RELIABILITY</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">CREATIVITY</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">FULLSTACK ENGINEERING</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">PRODUCT DESIGN</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">CLOUD ARCHITECTURE</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">API ENGINEERING</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">SPEED</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">RELIABILITY</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">CREATIVITY</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">FULLSTACK ENGINEERING</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">PRODUCT DESIGN</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">CLOUD ARCHITECTURE</span><span class="marquee-sep">✦</span>
+          <span class="marquee-item">API ENGINEERING</span><span class="marquee-sep">✦</span>
         </div>
       </div>
       <div class="marquee-wrap reverse">

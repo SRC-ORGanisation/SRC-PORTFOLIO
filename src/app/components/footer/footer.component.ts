@@ -11,17 +11,17 @@ import { Component, ChangeDetectionStrategy } from '@angular/core';
           <span class="fl-s">S</span><span class="fl-dot">·</span><span class="fl-r">R</span><span class="fl-dot">·</span><span class="fl-c">C</span>
         </div>
         <ul class="f-links">
-          <li><a href="#story">Story</a></li>
-          <li><a href="#team">Team</a></li>
+          <li><a href="#story">Studio</a></li>
+          <li><a href="#pillars">Pillars</a></li>
           <li><a href="#work">Work</a></li>
-          <li><a href="#cta">Contact</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
         <button class="back-to-top" (click)="scrollToTop()">
           <span class="btt-arrow">↑</span>
           <span class="btt-text">Top</span>
         </button>
       </div>
-      <p class="f-copy">© 2024 SRC · Saiteja · Ravi Kishore · Chakri</p>
+      <p class="f-copy">© 2026 SRC · Speed · Reliability · Creativity</p>
     </footer>
   `,
     styles: [`

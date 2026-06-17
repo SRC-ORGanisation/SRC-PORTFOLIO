@@ -8,9 +8,11 @@ import { StoryComponent } from './components/story/story.component';
 import { TeamComponent } from './components/team/team.component';
 import { WorkComponent } from './components/work/work.component';
 import { ServicesComponent } from './components/services/services.component';
+import { TechComponent } from './components/tech/tech.component';
 import { ProcessComponent } from './components/process/process.component';
 import { TestimonialComponent } from './components/testimonial/testimonial.component';
 import { CtaComponent } from './components/cta/cta.component';
+import { ContactComponent } from './components/contact/contact.component';
 import { FooterComponent } from './components/footer/footer.component';
 
 @Component({
@@ -25,9 +27,11 @@ import { FooterComponent } from './components/footer/footer.component';
     TeamComponent,
     WorkComponent,
     ServicesComponent,
+    TechComponent,
     ProcessComponent,
     TestimonialComponent,
     CtaComponent,
+    ContactComponent,
     FooterComponent,
   ],
   template: `
@@ -61,6 +65,12 @@ import { FooterComponent } from './components/footer/footer.component';
     }
 
     @defer (on viewport) {
+      <app-tech />
+    } @placeholder {
+      <div style="min-height:400px"></div>
+    }
+
+    @defer (on viewport) {
       <app-process />
     } @placeholder {
       <div style="min-height:400px"></div>
@@ -76,6 +86,12 @@ import { FooterComponent } from './components/footer/footer.component';
       <app-cta />
     } @placeholder {
       <div style="min-height:300px"></div>
+    }
+
+    @defer (on viewport) {
+      <app-contact />
+    } @placeholder {
+      <div style="min-height:400px"></div>
     }
 
     <app-footer />
