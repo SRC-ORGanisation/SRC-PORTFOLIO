@@ -114,10 +114,10 @@ import { RevealDirective } from '../../directives/reveal.directive';
       gap: 2px;
       margin-top: 60px;
     }
-    .stat-box { 
-      background: var(--panel); 
-      padding: 36px 28px; 
-      text-align: center; 
+    .stat-box {
+      background: var(--panel);
+      padding: 32px 14px;
+      text-align: center;
       position: relative;
       overflow: hidden;
       border-radius: 4px;
@@ -138,7 +138,7 @@ import { RevealDirective } from '../../directives/reveal.directive';
       transition: opacity .4s;
     }
     .stat-box:hover .stat-glow { opacity: 1; }
-    .stat-n { font-family: 'Bebas Neue', sans-serif; font-size: 3.5rem; color: var(--gold); line-height: 1; }
+    .stat-n { font-family: 'Bebas Neue', sans-serif; font-size: clamp(1.9rem, 3.6vw, 3rem); color: var(--gold); line-height: 1; white-space: nowrap; }
     .stat-l {
       font-family: 'JetBrains Mono', monospace;
       font-size: .55rem;

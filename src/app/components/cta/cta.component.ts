@@ -118,8 +118,13 @@ import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive'
 
     @media (max-width: 900px) {
       .cta-h { font-size: clamp(5rem, 18vw, 8rem); }
-      .cta-badges { flex-direction: row; gap: 12px; }
+      .cta-badges { gap: 12px; }
       .cb { min-width: 0; flex: 1; padding: 16px 12px; }
+    }
+    @media (max-width: 600px) {
+      .cta-badges { gap: 10px; }
+      .cb { flex: 1 1 calc(50% - 5px); padding: 18px 10px; }
+      .cb-n { font-size: 2.2rem; }
     }
   `],
     changeDetection: ChangeDetectionStrategy.OnPush,

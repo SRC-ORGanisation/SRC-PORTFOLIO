@@ -18,7 +18,19 @@ import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive'
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="#contact" class="nav-btn" appMagnetic><span>Let's Build</span></a>
+      <button class="nav-burger" [class.open]="menuOpen" (click)="toggleMenu()" aria-label="Toggle menu" [attr.aria-expanded]="menuOpen">
+        <span></span><span></span><span></span>
+      </button>
     </nav>
+
+    <div class="mobile-menu" [class.open]="menuOpen">
+      <a href="#pillars" (click)="closeMenu()">Pillars</a>
+      <a href="#work" (click)="closeMenu()">Work</a>
+      <a href="#services" (click)="closeMenu()">Services</a>
+      <a href="#contact" (click)="closeMenu()">Contact</a>
+      <a href="#contact" (click)="closeMenu()" class="mm-cta">Let's Build</a>
+    </div>
+    <div class="mobile-scrim" [class.open]="menuOpen" (click)="closeMenu()"></div>
   `,
   styles: [`
     nav {
@@ -121,13 +133,101 @@ import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive'
     }
     .nav-btn span { position: relative; z-index: 1; }
 
+    /* Hamburger button — hidden on desktop */
+    .nav-burger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .nav-burger span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 2px;
+      transition: transform .3s var(--ease-out-expo), opacity .3s var(--ease-out-expo);
+    }
+    .nav-burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-burger.open span:nth-child(2) { opacity: 0; }
+    .nav-burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile dropdown menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 78px;
+      left: 12px;
+      right: 12px;
+      z-index: 499;
+      flex-direction: column;
+      gap: 4px;
+      padding: 14px;
+      background: rgba(3,3,10,.92);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(0,0,0,.6);
+      opacity: 0;
+      transform: translateY(-12px);
+      pointer-events: none;
+      transition: opacity .3s var(--ease-out-expo), transform .3s var(--ease-out-expo);
+    }
+    .mobile-menu.open { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    .mobile-menu a {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: .72rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(242,237,228,.6);
+      text-decoration: none;
+      padding: 16px 18px;
+      border-radius: 10px;
+      transition: background .25s, color .25s;
+    }
+    .mobile-menu a:hover, .mobile-menu a:active { background: rgba(255,255,255,.05); color: var(--gold); }
+    .mobile-menu .mm-cta {
+      margin-top: 6px;
+      text-align: center;
+      color: var(--bg);
+      background: var(--gold);
+      font-weight: 700;
+    }
+    .mobile-menu .mm-cta:hover, .mobile-menu .mm-cta:active { color: var(--bg); background: var(--ember); }
+
+    /* Scrim behind the open menu */
+    .mobile-scrim {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 498;
+      background: rgba(3,3,10,.5);
+      backdrop-filter: blur(2px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s;
+    }
+    .mobile-scrim.open { opacity: 1; pointer-events: auto; }
+
     @media (max-width: 900px) {
-      nav { 
-        padding: 16px 20px; 
+      nav {
+        padding: 12px 12px 12px 24px;
         width: calc(100% - 24px);
         top: 8px;
       }
       .nav-links, .nav-btn { display: none; }
+      .nav-burger { display: flex; }
+      .mobile-menu { display: flex; }
+      .mobile-scrim { display: block; }
     }
   `],
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -135,6 +235,7 @@ import { SmoothAnchorDirective } from '../../directives/smooth-anchor.directive'
 export class NavComponent {
   isScrolled = false;
   isHidden = false;
+  menuOpen = false;
   logoText = 'SRC';
 
   private lastScrollY = 0;
@@ -146,13 +247,24 @@ export class NavComponent {
     const scrollY = window.scrollY;
     this.isScrolled = scrollY > 80;
 
-    // Hide on scroll down, show on scroll up
-    if (scrollY > this.lastScrollY && scrollY > 300) {
+    // Hide on scroll down, show on scroll up — but never hide while the mobile menu is open
+    if (!this.menuOpen && scrollY > this.lastScrollY && scrollY > 300) {
       this.isHidden = true;
     } else {
       this.isHidden = false;
     }
     this.lastScrollY = scrollY;
+    this.cdr.markForCheck();
+  }
+
+  toggleMenu(): void {
+    this.menuOpen = !this.menuOpen;
+    this.cdr.markForCheck();
+  }
+
+  closeMenu(): void {
+    if (!this.menuOpen) return;
+    this.menuOpen = false;
     this.cdr.markForCheck();
   }
 

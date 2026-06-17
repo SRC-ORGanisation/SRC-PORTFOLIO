@@ -260,8 +260,9 @@ export class ContactComponent {
     this.status = 'sending';
     this.cdr.markForCheck();
 
+    let res: Response;
     try {
-      const res = await fetch(this.endpoint, {
+      res = await fetch(this.endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
@@ -275,19 +276,35 @@ export class ContactComponent {
           _captcha: 'false',
         }),
       });
-      const data = await res.json().catch(() => ({}));
-
-      if (res.ok && (data.success === 'true' || data.success === true)) {
-        this.status = 'success';
-        this.model = { name: '', email: '', company: '', project_type: '', message: '', _honey: '' };
-        form.resetForm();
-      } else {
-        throw new Error(data?.message || 'Unexpected response');
-      }
-    } catch {
+    } catch (err) {
+      // Request never reached the server (offline, CORS, or blocked by an ad/tracker/shield).
+      console.error('[contact] request failed to reach FormSubmit:', err);
       this.status = 'error';
       this.errorMsg =
-        "Couldn't send your message just now. Please email us directly at srcai2026@gmail.com and we'll jump on it.";
+        "Couldn't reach our mail service — it may be blocked by a browser shield or ad-blocker. Please email us directly at srcai2026@gmail.com.";
+      this.cdr.markForCheck();
+      return;
+    }
+
+    const data = await res.json().catch(() => ({}) as any);
+    const succeeded = res.ok && (data.success === 'true' || data.success === true);
+
+    if (succeeded) {
+      this.status = 'success';
+      this.model = { name: '', email: '', company: '', project_type: '', message: '', _honey: '' };
+      form.resetForm();
+    } else {
+      // Got a response, but FormSubmit didn't accept it. Surface the real reason.
+      console.warn('[contact] FormSubmit did not accept the submission:', res.status, data);
+      const reason = String(data?.message || '').toLowerCase();
+      if (reason.includes('activat') || reason.includes('confirm')) {
+        this.errorMsg =
+          'Almost there — this form needs a one-time activation. Check srcai2026@gmail.com for the FormSubmit confirmation email, click "Activate Form", then send again.';
+      } else {
+        this.errorMsg =
+          "Couldn't send your message just now. Please email us directly at srcai2026@gmail.com and we'll jump on it.";
+      }
+      this.status = 'error';
     }
     this.cdr.markForCheck();
   }
